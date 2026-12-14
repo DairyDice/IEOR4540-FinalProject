@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.DS_Store
+data/
+runs/
+.cache/
+*.pem
+.env
+*.zip
+*.docx
+*.pdf
+.ipynb_checkpoints/

@@ -1,0 +1,74 @@
+{
+  "seed": 4540,
+  "main_k": 32,
+  "budgets": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "meshes": [
+    "thingi-34785",
+    "thingi-39573",
+    "thingi-40443",
+    "shapenet-chair",
+    "shapenet-table",
+    "shapenet-vessel",
+    "thingi-45009",
+    "thingi-36069",
+    "thingi-39572",
+    "shapenet-lamp",
+    "shapenet-bottle",
+    "shapenet-bench"
+  ],
+  "sweep_meshes": [
+    "thingi-40443",
+    "shapenet-chair"
+  ],
+  "profiles": {
+    "smoke": {
+      "data": "smoke",
+      "steps": 150,
+      "batch": 128,
+      "lr": 0.002,
+      "resolution": 33,
+      "interval": 50
+    },
+    "pilot": {
+      "data": "study",
+      "steps": 500,
+      "batch": 256,
+      "lr": 0.001,
+      "resolution": 49,
+      "interval": 100,
+      "features": 256
+    },
+    "study": {
+      "data": "study",
+      "steps": 10000,
+      "batch": 256,
+      "lr": 0.001,
+      "resolution": 65,
+      "interval": 250,
+      "holdout_seed": 120315,
+      "features": 256
+    }
+  },
+  "core_meshes": [
+    "thingi-34785",
+    "thingi-39573",
+    "thingi-40443",
+    "shapenet-chair",
+    "shapenet-table",
+    "shapenet-vessel"
+  ],
+  "expanded_meshes": [
+    "thingi-45009",
+    "thingi-36069",
+    "thingi-39572",
+    "shapenet-lamp",
+    "shapenet-bottle",
+    "shapenet-bench"
+  ],
+  "status": "Team-selected Full Option B. TA supports two prespecified sweep meshes and separable correction; no professor approval asserted."
+}

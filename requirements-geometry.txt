@@ -1,0 +1,2 @@
+# Optional local import/audit tool. Neural-network training does not import Qt or MeshLab.
+pymeshlab==2025.7.post1

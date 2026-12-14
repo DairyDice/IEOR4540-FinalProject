@@ -1,0 +1,39 @@
+{
+  "v1": {
+    "commit": "5572ef25bcee9730ea7817a6c7cd7c4e17b52b73",
+    "core_sha256": "ca6c5757f1534c3e4990ffa7e694d4077df03637399530f06fb444f157f0f2c7",
+    "tables": {
+      "reports/formal/shapenet-bench.csv": "0bba2e40e15358ceec05f5fe51b97955070702538219484533612610fb314cfa",
+      "reports/formal/shapenet-bottle.csv": "6dcfb5682f7168c703d09234d652c6abb34b7d4b8ac9c3d772b5c70134937e84",
+      "reports/formal/shapenet-chair.csv": "56feb155f99d65d539715906156ce908564be2139c8590cf9b53c8f3d70ae182",
+      "reports/formal/shapenet-lamp.csv": "fdfc175c0d596b2cf045071847a099d122e7709055b8668fb8c2a9810634151c",
+      "reports/formal/shapenet-table.csv": "ea1ed912423e5ea82ec4ba1634c022960413043bec30b0d24d5f8e81ab804a6c",
+      "reports/formal/shapenet-vessel.csv": "863bb99bfb9a39a1700cab9364c3fbb8c51b9b6bd001bc1a69cfc39528fdef19",
+      "reports/formal/thingi-34785.csv": "24c26879295f732e7d4bbefc6f53f8b3a15d2f9002555fe4bc7f49284f29d963",
+      "reports/formal/thingi-36069.csv": "1c73d92be878b732c9f8fb08c4c92ff9d2f86c91c06dfe15d1411c6fc1a26ad5",
+      "reports/formal/thingi-39572.csv": "2b9ef7742c9ce65a9818b87809a4b9059292953a9cc04fd53ef18d6a99e39c70",
+      "reports/formal/thingi-39573.csv": "de38288896f810c3bbd19a44b7e8bf2c1368b944aa79f3c7203931117252306b",
+      "reports/formal/thingi-40443.csv": "8180a59ae544a7a375b489f9aac105eb328cc98dc2f8eedea2e84cef23c6f072",
+      "reports/formal/thingi-45009.csv": "519e62cac2c8f3b659a529249d11319a5d22a88850c87f7687d90298763bdf32"
+    }
+  },
+  "phase1": {
+    "commit": "339a6b5f8816ad8d146eaf7b9156877d29c4d8ed",
+    "core_sha256": "b13224136094c04235c2b83b20fb931921354b879f751f67f279bca4dfaf382f",
+    "tables": {
+      "reports/v2_phase1/new_fits.csv": "64b50aecf91621ec0c0ceb9d900f712b04aa1301b4fcaf678e357ccf81a7f624"
+    }
+  },
+  "phase2": {
+    "commit": "4057013fd4c3073001139863a4a4722862acd6fc",
+    "core_sha256": "f71cf1b0ae581ebaef69ffbafdf1de8ec2d3c9038b0d069f99cdc480d9d68135",
+    "tables": {
+      "reports/v2_phase2/matched_results.csv": "6cb2a6dea0c9ed4b23e0663132cb83963473cc2ae32f6af11265646ce49db661"
+    }
+  },
+  "submission": {
+    "commit": "c2cb3d85eee439bb81fad14317300ef4942dd919",
+    "core_sha256": "178e3f5f6efd500e70d4c9a5fa85ea5d540e123e52d1f98d81ac632337c2a365",
+    "tables": {}
+  }
+}

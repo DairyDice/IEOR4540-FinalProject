@@ -1,0 +1,27 @@
+{
+  "torch": "2.7.1",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "cpu_threads": 4,
+  "interop_threads": 1,
+  "seed": 4540,
+  "weights": "random",
+  "features": 256,
+  "blocks": 11,
+  "warmups_calls": {
+    "1": [
+      40,
+      32
+    ],
+    "128": [
+      12,
+      12
+    ],
+    "8192": [
+      2,
+      1
+    ]
+  },
+  "decoder": "fac7469b1d4b8847229a736b2d898804da494f75ed2ee25a1adfa527412b6d90",
+  "core": "178e3f5f6efd500e70d4c9a5fa85ea5d540e123e52d1f98d81ac632337c2a365",
+  "m2": "1c0bcbfffe27eca3c798df86f18fd2d847262d2d209fc363dcc96349b9c4e448"
+}

@@ -1,0 +1,52 @@
+{
+  "v1_commit": "5572ef25bcee9730ea7817a6c7cd7c4e17b52b73",
+  "phase1_commit": "339a6b5",
+  "v1_source": "ca6c5757f1534c3e4990ffa7e694d4077df03637399530f06fb444f157f0f2c7",
+  "phase2_source": "f71cf1b0ae581ebaef69ffbafdf1de8ec2d3c9038b0d069f99cdc480d9d68135",
+  "profile": "v2_phase2",
+  "model": "modulated",
+  "k": 32,
+  "methods": [
+    "random",
+    "fps",
+    "curvature"
+  ],
+  "historical_seed": 4540,
+  "new_seeds": [
+    4541,
+    4542
+  ],
+  "settings": {
+    "data": "study",
+    "steps": 10000,
+    "batch": 256,
+    "lr": 0.001,
+    "resolution": 65,
+    "interval": 250,
+    "holdout_seed": 120315,
+    "features": 256,
+    "chamfer_seed": 4540
+  },
+  "meshes": {
+    "thingi-36069": {
+      "data_id": "6568c38ac34df89a5234ec74044f3fa4a2d7aa7ec67b162cc41018249f4b0a3b",
+      "study_sha256": "3590ece193ee46581721f27f6ce26bf32a06496223246087957114c6504e3c97",
+      "holdout_sha256": "cbd9d39d4d34e3f492ecf59b30c395445935b8ff9152395e4aec7719e575d22f"
+    },
+    "thingi-39573": {
+      "data_id": "740e6c183e37be4b8bbcb3a3ceb770643f94bb21f30bb6cc8c0a3fa13d4d9840",
+      "study_sha256": "c33ca0cc658235b35da79f6c4166db1202f9f4ae49b0265601381f97a6107e3e",
+      "holdout_sha256": "579f077c0b4fd093064c3b1c75ce524adc68a5101b89dc40c0d8d9bcdef4e84c"
+    },
+    "shapenet-chair": {
+      "data_id": "cb7bdd83a0172d16bbdfdb4257a7d3b063cd98f8ea05bec9de57501e240f6107",
+      "study_sha256": "7baed72a922ec26acf38cfe13d76967dd0811889ff681d559595bbefa0aa1dca",
+      "holdout_sha256": "bab28c4976fed5e6ca644ec402b19f0aa311c513c85076fe49630117fa140a5b"
+    },
+    "shapenet-vessel": {
+      "data_id": "86dcc58ce69ebb33a77312ebed26fc9a57eb6b23e2ae4fe139b8be9a717e6a5f",
+      "study_sha256": "ea13402833f46224a4ae3f12230e3cda7c71c7e56870cd94d87672136832f40f",
+      "holdout_sha256": "8736cd1a36fa4fcc5d79f16bcae23c0f09fc2eb2d7f61839046d09d7cdc8182f"
+    }
+  }
+}

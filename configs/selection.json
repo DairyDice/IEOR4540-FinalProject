@@ -1,0 +1,130 @@
+{
+  "revision": "cd32162f2f7b2e7fb0d6698704ee4660fde62bb6",
+  "rule": "In official input_summary.csv order, first STL basename containing gear, plate, clip respectively with all seven quality flags TRUE and zero self and coplanar intersections in geometry_data.csv. Validate locally. The clip is the sweep mesh. Freeze before model comparison.",
+  "excluded": [
+    {
+      "id": "34783",
+      "reason": "official intersections",
+      "self_intersections": "22",
+      "coplanar_intersections": "0"
+    },
+    {
+      "id": "34784",
+      "reason": "official intersections",
+      "self_intersections": "249",
+      "coplanar_intersections": "38"
+    },
+    {
+      "id": "37786",
+      "reason": "official intersections",
+      "self_intersections": "3",
+      "coplanar_intersections": "0"
+    },
+    {
+      "id": "42822",
+      "role": "knob",
+      "reason": "Single Component"
+    },
+    {
+      "id": "44000",
+      "role": "knob",
+      "reason": "intersections"
+    },
+    {
+      "id": "37219",
+      "role": "bracket",
+      "reason": "No duplicated faces, Edge manifold, No degenerate faces, Vertex manifold, intersections"
+    },
+    {
+      "id": "37221",
+      "role": "bracket",
+      "reason": "No duplicated faces, Edge manifold, No degenerate faces, Vertex manifold, PWN, intersections"
+    }
+  ],
+  "thingi10k": [
+    {
+      "dataset": "Thingi10K",
+      "id": "34785",
+      "role": "gear assembly component",
+      "original": "gear_knee.stl",
+      "thing_id": "10955",
+      "author": "GeneralRulofDumb",
+      "license": "Creative Commons - Attribution - Share Alike",
+      "url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/cd32162f2f7b2e7fb0d6698704ee4660fde62bb6/raw_meshes/34785.stl",
+      "official_self_intersections": 0,
+      "official_coplanar_intersecting_faces": 0,
+      "sha256": "cdbc63a18c83b5d5e94922dccaf4f5b6e1cd86fafee2e85ecfbc5e4c47001589"
+    },
+    {
+      "dataset": "Thingi10K",
+      "id": "39573",
+      "role": "broad plate",
+      "original": "servoplate.stl",
+      "thing_id": "12256",
+      "author": "sliptonic",
+      "license": "Creative Commons - Attribution",
+      "url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/cd32162f2f7b2e7fb0d6698704ee4660fde62bb6/raw_meshes/39573.stl",
+      "official_self_intersections": 0,
+      "official_coplanar_intersecting_faces": 0,
+      "sha256": "50ac0997101c1f2129f3f25e0838a9b1d3344450c2205d668b52ffb270550368"
+    },
+    {
+      "dataset": "Thingi10K",
+      "id": "40443",
+      "role": "thin clip",
+      "original": "FilamentClipC_175.stl",
+      "thing_id": "12516",
+      "author": "Madox",
+      "license": "Creative Commons - Attribution - Non-Commercial",
+      "url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/cd32162f2f7b2e7fb0d6698704ee4660fde62bb6/raw_meshes/40443.stl",
+      "official_self_intersections": 0,
+      "official_coplanar_intersecting_faces": 0,
+      "sha256": "c3adf838b42cbbe8317516db1923600be0621ec5727c2ad55460e0b14ba14ba4"
+    },
+    {
+      "dataset": "Thingi10K",
+      "id": "45009",
+      "role": "knob",
+      "original": "knob.stl",
+      "thing_id": "13657",
+      "author": "DEF",
+      "license": "Creative Commons - Attribution - Share Alike",
+      "url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/cd32162f2f7b2e7fb0d6698704ee4660fde62bb6/raw_meshes/45009.stl",
+      "official_self_intersections": 0,
+      "official_coplanar_intersecting_faces": 0,
+      "sha256": "57384f3138b245af46e12ebfcd38bf82b5a33840b39f201c442f4167367ef04a"
+    },
+    {
+      "dataset": "Thingi10K",
+      "id": "36069",
+      "role": "tube",
+      "original": "dime_counting_tube.stl",
+      "thing_id": "11322",
+      "author": "HPaul",
+      "license": "Creative Commons - Attribution - Share Alike",
+      "url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/cd32162f2f7b2e7fb0d6698704ee4660fde62bb6/raw_meshes/36069.stl",
+      "official_self_intersections": 0,
+      "official_coplanar_intersecting_faces": 0,
+      "sha256": "64ed08578c3a8c78c0a4d7ad2a071c25733610984dffca695e54aa507c534ee0"
+    },
+    {
+      "dataset": "Thingi10K",
+      "id": "39572",
+      "role": "bracket",
+      "original": "bracket.stl",
+      "thing_id": "12256",
+      "author": "sliptonic",
+      "license": "Creative Commons - Attribution",
+      "url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/cd32162f2f7b2e7fb0d6698704ee4660fde62bb6/raw_meshes/39572.stl",
+      "official_self_intersections": 0,
+      "official_coplanar_intersecting_faces": 0,
+      "sha256": "b569dd6463e0cef243f4a3b072f1613caa251d820f9d06602766d1ef9f50529e"
+    }
+  ],
+  "expanded_rule": "Same quality flags and zero intersections, in official input order. First matching knob, tube, bracket with 100 to 15000 faces.",
+  "metadata_sha256": {
+    "geometry_data.csv": "b12c8d2289125a0d3af3f344a4c5dcfa2114d67a951312505e94210d1cfdbc2f",
+    "contextual_data.csv": "0f1dd2c6aee9d17b4074468899f6e4dffff4d73aee29830802c642b8c8d7b470",
+    "input_summary.csv": "191e0f8c1b423f0d243a8aee5e4d7bae43b710c1b42ec715adc69aa31a8154cf"
+  }
+}

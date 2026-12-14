@@ -1,0 +1,8 @@
+# Install the hardware-appropriate PyTorch build before installing this file.
+torch>=2.7,<3
+numpy>=2,<2.5
+scipy>=1.15,<2
+trimesh==5.2.2
+rtree==1.4.1
+scikit-image==0.26.0
+matplotlib>=3.10,<4

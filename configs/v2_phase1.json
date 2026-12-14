@@ -1,0 +1,12 @@
+{
+  "v1_commit": "5572ef25bcee9730ea7817a6c7cd7c4e17b52b73",
+  "v1_source": "ca6c5757f1534c3e4990ffa7e694d4077df03637399530f06fb444f157f0f2c7",
+  "meshes": ["thingi-40443", "shapenet-chair"],
+  "seed": 4540,
+  "k": 32,
+  "profile": "v2_phase1",
+  "fits_per_mesh": [["plain", 0], ["modulated_pe", 0], ["efficient", 128], ["efficient", 512]],
+  "extra_control": ["shapenet-chair", "efficient_exact", 256],
+  "clip_control": "runs/control/thingi-40443_efficient_exact_32_fps_s4540_1aa90c6971c6",
+  "settings": {"data":"study", "steps":10000, "batch":256, "lr":0.001, "resolution":65, "interval":250, "holdout_seed":120315, "features":256}
+}

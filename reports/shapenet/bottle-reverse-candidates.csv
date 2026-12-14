@@ -1,0 +1,5 @@
+model_id,raw_sha256,removed_faces,result
+1071fa4cddb2da2fc8724d5673a063a6,d3156ceb3a27805e93890e1d4b1187b3de2d1b1db0cb42abb989a6d1599f80fa,322,"Mesh failed quality screening: {'finite': True, 'closed': False, 'winding': True, 'single_component': False, 'unique_faces': True, 'nondegenerate': True}, volume=0.07006956159276428"
+109d55a137c042f5760315ac3bf2c13e,713a6fd1118c6e36822fbe01fd3642bcafe63f4bd5a69fd475185f383a2abbde,1944,"Mesh failed quality screening: {'finite': True, 'closed': False, 'winding': False, 'single_component': True, 'unique_faces': True, 'nondegenerate': True}, volume=0.019708321493571917"
+10dff3c43200a7a7119862dbccbaa609,c77285fe4efdb5fbe1ce1f80e151f1a37c543ef3189505d965145754329da099,,No eligible reversal or higher face multiplicity
+10f709cecfbb8d59c2536abb1e8e5eab,80e157f1d1b4b9c720e197df80e49918b90aaac39f1daba82b992a34407b7eff,2156,selected

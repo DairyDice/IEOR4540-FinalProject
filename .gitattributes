@@ -1,0 +1,2 @@
+# Keep source digests and original CSV line endings identical on checkout.
+* -text

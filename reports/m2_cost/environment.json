@@ -1,0 +1,26 @@
+{
+  "chip": "Apple M1",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "torch": "2.7.1",
+  "cpu_threads": 4,
+  "interop_threads": 1,
+  "dtype": "float32",
+  "blocks": 11,
+  "warmups_and_calls": {
+    "1": [
+      40,
+      32
+    ],
+    "128": [
+      12,
+      12
+    ],
+    "8192": [
+      2,
+      1
+    ]
+  },
+  "timer": "perf_counter_ns",
+  "shuffle_seed": 4540,
+  "source": "1c0bcbfffe27eca3c798df86f18fd2d847262d2d209fc363dcc96349b9c4e448"
+}
